@@ -21,7 +21,81 @@
 #ifndef __STATS_H__
 #define __STATS_H__
 
-/* Add Your Declarations and Function Comments here */ 
+/**
+ * @brief Prints the statistics of an array including minimum, maximum, mean, and median.
+ *
+ * @param array Pointer to the data array
+ * @param length Size of the data array
+ *
+ * @return None
+ */
+void print_statistics(unsigned char *array, unsigned int length);
+
+
+/**
+ * @brief Prints the elements of an array.
+ *
+ * @param array Pointer to the data array
+ * @param length Size of the data array
+ *
+ * @return None
+ */
+void print_array(unsigned char *array, unsigned int length);
+
+
+/**
+ * @brief Finds the median value of an array.
+ *
+ * @param array Pointer to the data array
+ * @param length Size of the data array
+ *
+ * @return Median value of the array
+ */
+unsigned char find_median(unsigned char *array, unsigned int length);
+
+
+/**
+ * @brief Calculates the mean value of an array.
+ *
+ * @param array Pointer to the data array
+ * @param length Size of the data array
+ *
+ * @return Mean value of the array
+ */
+unsigned char find_mean(unsigned char *array, unsigned int length);
+
+
+/**
+ * @brief Finds the maximum value in an array.
+ *
+ * @param array Pointer to the data array
+ * @param length Size of the data array
+ *
+ * @return Maximum value of the array
+ */
+unsigned char find_maximum(unsigned char *array, unsigned int length);
+
+
+/**
+ * @brief Finds the minimum value in an array.
+ *
+ * @param array Pointer to the data array
+ * @param length Size of the data array
+ *
+ * @return Minimum value of the array
+ */
+unsigned char find_minimum(unsigned char *array, unsigned int length);
+
+
+/**
+ * @brief Sorts an array from largest to smallest.
+ *
+ * @param array Pointer to the data array
+ * @param length Size of the data array
+ *
+ * @return None
+ */
+void sort_array(unsigned char *array, unsigned int length);
 
 /**
  * @brief <Add Brief Description of Function Here>

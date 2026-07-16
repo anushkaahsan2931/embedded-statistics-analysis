@@ -9,14 +9,14 @@
  *
  *****************************************************************************/
 /**
- * @file <Add File Name> 
- * @brief <Add Brief Description Here >
+ * @file stats.c
+ * @brief Implementation file for statistical analysis functions
  *
- * <Add Extended Description Here>
+ * This file contains functions to calculate statistics including
+ * minimum, maximum, mean, median, and sorting of a data set.
  *
- * @author <Add FirsName LastName>
- * @date <Add date >
- *
+ * @author Anushka Ahsan
+ * @16 July 2026
  */
 
 
@@ -27,7 +27,7 @@
 /* Size of the Data Set */
 #define SIZE (40)
 
-void main() {
+int main() {
 
   unsigned char test[SIZE] = { 34, 201, 190, 154,   8, 194,   2,   6,
                               114, 88,   45,  76, 123,  87,  25,  23,
@@ -38,6 +38,67 @@ void main() {
   /* Other Variable Declarations Go Here */
   /* Statistics and Printing Functions Go Here */
 
+  return 0;
 }
 
-/* Add other Implementation File Code Here */
+/**
+ * @brief Prints statistics of an array.
+ */
+void print_statistics(unsigned char *array, unsigned int length)
+{
+
+}
+
+
+/**
+ * @brief Prints the contents of an array.
+ */
+void print_array(unsigned char *array, unsigned int length)
+{
+
+}
+
+
+/**
+ * @brief Finds median value of an array.
+ */
+unsigned char find_median(unsigned char *array, unsigned int length)
+{
+
+}
+
+
+/**
+ * @brief Finds mean value of an array.
+ */
+unsigned char find_mean(unsigned char *array, unsigned int length)
+{
+
+}
+
+
+/**
+ * @brief Finds maximum value of an array.
+ */
+unsigned char find_maximum(unsigned char *array, unsigned int length)
+{
+
+}
+
+
+/**
+ * @brief Finds minimum value of an array.
+ */
+unsigned char find_minimum(unsigned char *array, unsigned int length)
+{
+
+}
+
+
+/**
+ * @brief Sorts an array from largest to smallest.
+ */
+void sort_array(unsigned char *array, unsigned int length)
+{
+
+}
