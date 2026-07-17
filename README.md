@@ -28,7 +28,7 @@ Features :
 7. Demonstrates modular C programming using header and implementation files
 
 
-Files Included
+Files Included :
 
 * stats.c :
  Implementation file containing the main program and statistical analysis functions.
