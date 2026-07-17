@@ -1,6 +1,7 @@
 # Embedded Statistics Analysis Project  in C
 
 Author: Anushka Ahsan
+
 Date: July 16 , 2026
 
 ## Project Description
