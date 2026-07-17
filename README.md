@@ -10,6 +10,7 @@ This project implements a simple statistical analysis application written in C. 
 
 This project was completed as part of an embedded systems programming assignment to practice C programming fundamentals, compilation, debugging, and version control using Git.
 
+
 Features :
 
 1. Calculates the minimum value of a dataset
@@ -26,18 +27,20 @@ Features :
 
 7. Demonstrates modular C programming using header and implementation files
 
+
 Files Included
 
 * stats.c :
  Implementation file containing the main program and statistical analysis functions.
 
-stats.h :
+* stats.h :
  Header file containing function declarations and documentation.
 
-README.md :
+* README.md :
  Project documentation and description.
 
-Functions Implemented
+
+Functions Implemented :
 
 main() :
  Entry point of the program.
@@ -62,6 +65,7 @@ find_minimum() :
  
 sort_array() :
  Sorts the dataset from largest to smallest.
+
  
 Technologies Used :
 
@@ -80,7 +84,8 @@ Compilation and Execution :
 The program can be compiled using a C compiler such as Clang or GCC.
 
 
-Learning Outcomes
+
+Learning Outcomes :
 
 Through this project, I practiced:
 
