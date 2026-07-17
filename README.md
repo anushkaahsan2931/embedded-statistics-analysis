@@ -1,17 +1,70 @@
-# C1M1 Statistical Analytics Project
+# Embedded Statistics Analysis Project  in C
 
 Author: Anushka Ahsan
+Date: July 16 , 2026
 
 ## Project Description
 
-This repository contains a C programming project that performs statistical analysis on a dataset of unsigned char values.
+This project implements a simple statistical analysis application written in C. The program processes an array of unsigned char data values and calculates important statistical metrics including the minimum, maximum, mean, and median values. It also sorts the dataset from largest to smallest and displays the results in a formatted manner.
 
-The program calculates:
-- Maximum value
-- Minimum value
-- Mean value
-- Median value
+This project was completed as part of an embedded systems programming assignment to practice C programming fundamentals, compilation, debugging, and version control using Git.
 
-The program also sorts the dataset from largest to smallest and prints the sorted array and calculated statistics to the command line.
+Features
+Calculates the minimum value of a dataset
+Calculates the maximum value of a dataset
+Calculates the mean (average) value
+Calculates the median value
+Sorts an array from largest to smallest
+Prints statistical results in a clear format
+Demonstrates modular C programming using header and implementation files
 
-This project demonstrates basic C programming concepts including functions, arrays, pointers, loops, compilation using a C compiler, and version control using Git.
+Files Included
+stats.c
+
+Implementation file containing the main program and statistical analysis functions.
+
+stats.h
+
+Header file containing function declarations and documentation.
+
+README.md
+
+Project documentation and description.
+
+Functions Implemented
+main()
+Entry point of the program.
+print_statistics()
+Calculates and prints the statistics of the dataset.
+print_array()
+Prints the contents of an array.
+find_median()
+Finds the median value of the dataset.
+find_mean()
+Calculates the average value of the dataset.
+find_maximum()
+Finds the maximum value in the dataset.
+find_minimum()
+Finds the minimum value in the dataset.
+sort_array()
+Sorts the dataset from largest to smallest.
+Technologies Used
+C Programming Language
+Clang Compiler (GCC-compatible C compilation workflow)
+Git & GitHub
+Command Line Development Environment
+Compilation and Execution
+
+The program can be compiled using a C compiler such as Clang or GCC.
+
+
+Learning Outcomes
+
+Through this project, I practiced:
+
+Writing and organizing C programs
+Using arrays and pointers
+Creating and using header files
+Implementing basic statistical algorithms
+Compiling and testing C applications
+Using Git for version control and project management
